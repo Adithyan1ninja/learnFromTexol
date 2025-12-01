@@ -1,0 +1,10 @@
+def powerfinder(a):
+    b=a%10
+    c=int(a/10)
+    return(b,c)
+
+n=35
+value1,value2=powerfinder(n)
+print(value1,value2)
+
+

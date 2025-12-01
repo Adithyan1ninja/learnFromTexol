@@ -1,0 +1,11 @@
+def hi():
+    return("hello")
+
+
+def hello():
+    a=hi()
+    print(a)
+
+
+
+
